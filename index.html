@@ -1,0 +1,838 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAWAT BAKERY • Est. 1999 | Sector 12, Noida — Artisanal Cakes & Savory Bakes</title>
+  <meta name="description" content="Rawat Bakery in Sector 12, Noida (Est. 1999). Rated 4.4★ across 3,200+ reviews. Bespoke wedding & birthday cakes, hot aloo & paneer patties, golden cake rusks, and everyday bakes (₹1–400)." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0E0E10',
+            slateCard: '#16161A',
+            slateElevated: '#1E1E24',
+            gold: '#D4AF37',
+            goldMuted: '#C5A059',
+            ivory: '#F5F5F7',
+            silver: '#A0A0AB',
+            whatsapp: '#25D366',
+            whatsappDark: '#1DA851',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0E0E10;
+      color: #F5F5F7;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .hairline-border {
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+    .subtle-grid {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0E0E10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2C2C34;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C5A059;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian pb-20 md:pb-0">
+
+  <!-- Top Editorial Status Bar -->
+  <div class="bg-[#09090B] border-b border-white/[0.06] text-xs py-2.5 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-silver">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-2 text-ivory font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          Open Daily • Closes 10:00 PM
+        </span>
+        <span class="hidden sm:inline text-white/15">|</span>
+        <span class="hidden sm:inline">Shop No-9, near Barat Ghar, Block O, Sector 12, Noida</span>
+      </div>
+      <div class="flex items-center gap-4 ml-auto sm:ml-0">
+        <span class="text-goldMuted font-medium">₹1–400 Everyday Pricing</span>
+        <span class="text-white/15">|</span>
+        <a href="tel:+919810608067" class="text-ivory hover:text-gold transition font-medium">
+          <i class="fa-solid fa-phone text-gold text-[11px] mr-1.5"></i>+91 98106 08067
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist Luxury Sticky Header -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-white/[0.08]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Wordmark -->
+      <a href="#" class="flex items-center gap-3.5 group">
+        <div class="w-10 h-10 rounded-lg bg-slateCard gold-border flex items-center justify-center text-gold font-serif font-bold text-2xl tracking-tight group-hover:border-gold transition">
+          R
+        </div>
+        <div>
+          <span class="font-serif font-bold text-xl sm:text-2xl tracking-[0.12em] text-ivory uppercase block leading-none">
+            Rawat Bakery
+          </span>
+          <span class="text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.2em] text-goldMuted block mt-1">
+            Est. 1999 • Sector 12, Noida
+          </span>
+        </div>
+      </a>
+
+      <!-- Clean Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-semibold uppercase tracking-[0.14em] text-silver">
+        <a href="#heritage" class="hover:text-gold transition">Heritage</a>
+        <a href="#menu" class="hover:text-gold transition">Menu</a>
+        <a href="#custom-cakes" class="hover:text-gold transition">Custom Cakes</a>
+        <a href="#reviews" class="hover:text-gold transition">Reviews</a>
+        <a href="#visit" class="hover:text-gold transition">Visit Us</a>
+      </nav>
+
+      <!-- Direct Action Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:+919810608067" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slateCard hover:bg-slateElevated hairline-border text-ivory text-xs font-semibold tracking-wide transition">
+          <i class="fa-solid fa-phone text-gold text-[11px]"></i>
+          <span>Call Counter</span>
+        </a>
+        <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery%20(Sector%2012%2C%20Noida)%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-lg bg-gold hover:bg-goldMuted text-obsidian text-xs font-bold uppercase tracking-wider transition shadow-lg shadow-black/40">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>WhatsApp Order</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section -->
+  <section class="relative overflow-hidden pt-12 pb-20 sm:pt-20 sm:pb-28 subtle-grid">
+    <!-- Subtle Warm Gold Ambient Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[320px] bg-gold/[0.06] blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full bg-slateCard gold-border text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
+            <span>Est. 1999</span>
+            <span class="text-white/20">•</span>
+            <span>Sector 12, Noida</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-[64px] font-bold text-ivory leading-[1.06] tracking-tight">
+            Timeless Craft in Every <span class="text-gold italic font-semibold">Celebration</span> & Bite.
+          </h1>
+
+          <p class="text-base sm:text-lg text-silver max-w-2xl leading-relaxed font-normal">
+            For over 25 years near Barat Ghar in Sector 12, Rawat Bakery has defined Noida’s neighborhood baking tradition. Renowned for bespoke wedding and birthday cakes, piping-hot aloo and paneer patties, golden cake rusks, and accessible everyday pricing (<span class="text-ivory font-medium">₹1–400</span>) backed by a <span class="text-gold font-medium">4.4 ★ rating across 3,200+ reviews</span>.
+          </p>
+
+          <!-- Primary & Secondary Direct CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20enquire%20about%20cakes%20or%20snacks%20for%20pickup." target="_blank" rel="noopener noreferrer" class="px-7 py-4 rounded-lg bg-gold hover:bg-goldMuted text-obsidian font-bold text-xs sm:text-sm uppercase tracking-wider transition flex items-center gap-2.5 shadow-xl shadow-black/50">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Order on WhatsApp</span>
+            </a>
+            <a href="tel:+919810608067" class="px-7 py-4 rounded-lg bg-slateCard hover:bg-slateElevated hairline-border text-ivory font-semibold text-xs sm:text-sm tracking-wide transition flex items-center gap-2.5">
+              <i class="fa-solid fa-phone text-gold text-xs"></i>
+              <span>Call +91 98106 08067</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Moody Architectural Imagery -->
+        <div class="lg:col-span-5">
+          <div class="bg-slateCard p-3.5 rounded-2xl hairline-border shadow-2xl">
+            <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-obsidian">
+              <img 
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" 
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/16161A/D4AF37?text=RAWAT+BAKERY+NOIDA';"
+                alt="Signature Dark Chocolate Celebration Cake at Rawat Bakery Noida" 
+                class="w-full h-full object-cover brightness-95 hover:scale-105 transition duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-gold">Bespoke & Daily Counter</p>
+                  <p class="font-serif text-xl font-bold text-ivory mt-0.5">Signature Celebration Cakes</p>
+                </div>
+                <span class="px-2.5 py-1 rounded bg-obsidian/80 gold-border text-[11px] font-semibold text-gold">
+                  Quick Takeaway
+                </span>
+              </div>
+            </div>
+
+            <!-- Subtle Metadata Footer inside Hero Card -->
+            <div class="mt-3.5 px-2 py-2 flex items-center justify-between text-xs text-silver">
+              <span><i class="fa-solid fa-location-dot text-gold mr-1.5"></i>Block O, Sector 12, Noida</span>
+              <a href="#menu" class="text-ivory hover:text-gold font-semibold transition">Explore Menu →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Heritage & Trust Bar (4-Column Metric Strip) -->
+  <section id="heritage" class="bg-slateCard border-y border-white/[0.08]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+        
+        <div class="p-4 rounded-xl bg-obsidian/50 hairline-border">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-goldMuted">Heritage</p>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1">Est. 1999</p>
+          <p class="text-xs text-silver mt-1.5">25+ years serving Sector 12 & neighboring Noida blocks.</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-obsidian/50 hairline-border">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-goldMuted">Community Rating</p>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1">4.4 <span class="text-gold text-2xl">★</span></p>
+          <p class="text-xs text-silver mt-1.5">Trusted across 3,200+ verified local reviews & Zomato.</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-obsidian/50 hairline-border">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-goldMuted">Accessible Value</p>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1">₹1 – 400</p>
+          <p class="text-xs text-silver mt-1.5">Honest everyday pricing for snacks, pastries & cakes.</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-obsidian/50 hairline-border">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-goldMuted">Counter Hours</p>
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-1">10:00 PM</p>
+          <p class="text-xs text-silver mt-1.5">Open daily for quick takeaway & pre-booked pickups.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Signature Menu (Clean CSS/HTML Categorized Grid) -->
+  <section id="menu" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Heading -->
+      <div class="max-w-2xl mb-14">
+        <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Curated Counter Offerings</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mt-2">Signature Menu</h2>
+        <p class="text-silver text-sm sm:text-base mt-3 leading-relaxed">
+          Select any item below to initiate a direct WhatsApp order with our Sector 12 counter for rapid takeaway or scheduled event pickup.
+        </p>
+      </div>
+
+      <!-- Category 1: Celebration Cakes & Pastries -->
+      <div class="mb-16">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-8">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">I. Celebration Cakes & Pastries</h3>
+          <span class="text-xs font-medium uppercase tracking-widest text-goldMuted hidden sm:inline">Bespoke & Ready-to-Pick</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Item 1 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1519654793190-2e8a4806f1f2?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Tiered+Wedding+Cakes';" alt="Tiered Wedding & Engagement Cakes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Bespoke Order</span>
+                  <span class="text-xs font-semibold text-silver">Custom Quote</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Tiered Wedding & Engagement Cakes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Multi-tier floral and classic cream structures tailored for ring ceremonies, receptions, and Barat Ghar events.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Tiered%20Wedding%20%26%20Engagement%20Cakes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Photo+Printed+Cakes';" alt="Photo-Printed & Custom Theme Cakes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Custom Print</span>
+                  <span class="text-xs font-semibold text-silver">From ₹400</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Photo-Printed & Custom Theme Cakes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">High-definition edible sugar sheet prints and character themes layered over fresh chocolate or pineapple sponge.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Photo-Printed%20%26%20Custom%20Theme%20Cakes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Rainbow+Birthday+Cakes';" alt="Rainbow & Designer Birthday Cakes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Bestseller</span>
+                  <span class="text-xs font-semibold text-silver">₹350 – ₹400+</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Rainbow & Designer Birthday Cakes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Multi-colored vanilla sponge layers finished with light whipped cream and personalized celebration inscriptions.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Rainbow%20%26%20Designer%20Birthday%20Cakes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Pastries+%26+Cupcakes';" alt="Fresh Cream Pastries & Cupcakes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Daily Counter</span>
+                  <span class="text-xs font-semibold text-silver">₹50 – ₹80 / pc</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Fresh Cream Pastries & Cupcakes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Black Forest, Pineapple, Chocolate Truffle pastries, and frosted celebration cupcakes baked fresh every morning.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Fresh%20Cream%20Pastries%20%26%20Cupcakes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Category 2: Savory Hot Snacks -->
+      <div class="mb-16">
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-8">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">II. Savory Hot Snacks</h3>
+          <span class="text-xs font-medium uppercase tracking-widest text-goldMuted hidden sm:inline">Oven-Fresh Evening Classics</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Item 5 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Aloo+Patties';" alt="Classic Crispy Aloo Patties" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Sector 12 Staple</span>
+                  <span class="text-xs font-semibold text-silver">₹25 / pc</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Classic Crispy Aloo Patties</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Flaky golden puff pastry generously filled with spiced Noida-style potato masala, served hot through the evening.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Classic%20Crispy%20Aloo%20Patties." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Paneer+Patties';" alt="Spiced Paneer Patties" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Most Ordered</span>
+                  <span class="text-xs font-semibold text-silver">₹35 / pc</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Spiced Paneer Patties</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Crisp layered puff pastry packed with tender cottage cheese cubes tossed in aromatic Indian spices.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Spiced%20Paneer%20Patties." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 7 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Breads+%26+Buns';" alt="Freshly Baked Breads & Buns" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Daily Staple</span>
+                  <span class="text-xs font-semibold text-silver">₹35 – ₹60</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Freshly Baked Breads & Buns</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Soft milk loaves, burger buns, ladi pav, and sweet fruit buns baked daily for household kitchens.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Freshly%20Baked%20Breads%20%26%20Buns." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 8 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1599490659213-e2b9527bd087?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Savory+Namkeen+Mixes';" alt="Savory Namkeen Mixes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Pantry Classic</span>
+                  <span class="text-xs font-semibold text-silver">₹80 – ₹220</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Savory Namkeen Mixes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Crisp Indian namkeen blends, mathri, and spiced tea-time mixtures packed fresh for home entertaining.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Savory%20Namkeen%20Mixes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Category 3: Tea-Time Bakes & Rusks -->
+      <div>
+        <div class="flex items-center justify-between border-b border-white/[0.08] pb-4 mb-8">
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">III. Tea-Time Bakes & Rusks</h3>
+          <span class="text-xs font-medium uppercase tracking-widest text-goldMuted hidden sm:inline">Chai Accompaniments & Bulk Boxes</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Item 9 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Golden+Cake+Rusks';" alt="Golden Cake Rusks" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Signature Crunch</span>
+                  <span class="text-xs font-semibold text-silver">₹120 / pack</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Golden Cake Rusks</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Twice-baked vanilla and tutti-frutti cake rusks with a crisp golden snap crafted for evening chai.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Golden%20Cake%20Rusks." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 10 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Artisanal+Biscuits';" alt="Artisanal Biscuits & Cookies" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">House Baked</span>
+                  <span class="text-xs font-semibold text-silver">₹90 – ₹180</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Artisanal Biscuits & Cookies</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Roasted jeera, ajwain, coconut, and butter-almond bakery biscuits baked in small daily batches.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Artisanal%20Biscuits%20%26%20Cookies." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 11 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Soft+Tea+Muffins';" alt="Soft Tea Muffins" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Everyday Sweet</span>
+                  <span class="text-xs font-semibold text-silver">₹30 – ₹150</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Soft Tea Muffins</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Tender vanilla, tutti-frutti, and dark choco-chip muffins ideal for school tiffins and afternoon tea.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Soft%20Tea%20Muffins." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 12 -->
+          <article class="bg-slateCard rounded-xl overflow-hidden hairline-border hover:border-gold/40 transition flex flex-col justify-between">
+            <div>
+              <div class="h-44 overflow-hidden bg-obsidian">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='https://placehold.co/600x400/16161A/D4AF37?text=Party+Bulk+Snack+Boxes';" alt="Party Bulk Snack Boxes" class="w-full h-full object-cover brightness-90 hover:scale-105 transition duration-500" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Events & Gatherings</span>
+                  <span class="text-xs font-semibold text-silver">Custom Box</span>
+                </div>
+                <h4 class="font-serif text-xl font-bold text-ivory mt-1.5">Party Bulk Snack Boxes</h4>
+                <p class="text-xs text-silver mt-2 leading-relaxed">Curated individual snack boxes pairing patties, pastries, wafers, and cookies for Barat Ghar & office events.</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20order%20or%20enquire%20about%3A%20Party%20Bulk%20Snack%20Boxes." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-lg bg-slateElevated hover:bg-gold text-ivory hover:text-obsidian hairline-border text-xs font-semibold tracking-wide transition flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Order via WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Custom Cake Studio Section (Elegant 2-Column Split) -->
+  <section id="custom-cakes" class="py-20 sm:py-28 bg-slateCard border-y border-white/[0.08]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Column: Bespoke Cake Showcase -->
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">Bespoke Patisserie Desk</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory leading-tight">
+            Custom Cake Studio for Milestone Occasions
+          </h2>
+          <p class="text-silver text-sm sm:text-base leading-relaxed">
+            Whether hosting an intimate family birthday in Sector 12 or a grand reception at Barat Ghar next door, our cake specialists craft multi-tier wedding cakes, engagement centerpieces, photo-printed cakes, and custom character designs—with 100% eggless options available.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-obsidian hairline-border">
+              <p class="font-serif text-lg font-bold text-gold">Weddings & Engagements</p>
+              <p class="text-xs text-silver mt-1">Multi-tier floral & classic cream finishes scaled to your guest list.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-obsidian hairline-border">
+              <p class="font-serif text-lg font-bold text-gold">Birthdays & Themes</p>
+              <p class="text-xs text-silver mt-1">Rainbow layers, edible photo prints & bespoke character toppers.</p>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-obsidian/70 gold-border text-xs text-silver leading-relaxed">
+            <strong class="text-ivory">Counter Advisory:</strong> Evening hours between <span class="text-gold">5:30 PM – 8:30 PM</span> see brisk walk-in demand. Pre-booking custom cakes via WhatsApp ensures zero-wait pickup.
+          </div>
+        </div>
+
+        <!-- Right Column: Clear 3-Step Ordering via WhatsApp -->
+              <div class="lg:col-span-6 bg-obsidian p-6 sm:p-10 rounded-2xl gold-border shadow-2xl space-y-8">
+          <div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ivory">Three-Step Bespoke Ordering</h3>
+            <p class="text-xs text-silver mt-1">Direct consultation with our Sector 12 cake desk—no complex forms.</p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Step 1 -->
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-slateCard gold-border text-gold font-serif font-bold text-lg flex items-center justify-center shrink-0">
+                1
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ivory uppercase tracking-wider">Share Design & Weight</h4>
+                <p class="text-xs sm:text-sm text-silver mt-1 leading-relaxed">
+                  Send a reference photo or occasion theme (0.5 kg to 5+ kg tiered) directly on WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-slateCard gold-border text-gold font-serif font-bold text-lg flex items-center justify-center shrink-0">
+                2
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ivory uppercase tracking-wider">Confirm Flavor & Message</h4>
+                <p class="text-xs sm:text-sm text-silver mt-1 leading-relaxed">
+                  Choose from Chocolate Truffle, Black Forest, Fresh Pineapple, Butterscotch, or Red Velvet along with your cake inscription.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="flex items-start gap-4">
+              <div class="w-9 h-9 rounded-full bg-slateCard gold-border text-gold font-serif font-bold text-lg flex items-center justify-center shrink-0">
+                3
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ivory uppercase tracking-wider">Fresh Pickup in Sector 12</h4>
+                <p class="text-xs sm:text-sm text-silver mt-1 leading-relaxed">
+                  Collect your freshly finished cake from Shop No-9, near Barat Ghar, Block O at your scheduled time.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20consult%20about%20a%20Custom%20Celebration%20Cake%20(Occasion%2C%20Weight%20%26%20Flavor)." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-lg bg-gold hover:bg-goldMuted text-obsidian font-bold text-xs sm:text-sm uppercase tracking-wider transition flex items-center justify-center gap-2.5 shadow-lg">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Start WhatsApp Cake Consultation</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Sentiment & Reviews -->
+  <section id="reviews" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">4.4 ★ Across 3,200+ Reviews</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ivory mt-2">Neighborhood Patronage</h2>
+        </div>
+        <p class="text-silver text-sm max-w-md">
+          Reflections from longtime Sector 12 families, daily tea-time regulars, and event hosts across Noida.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <div class="bg-slateCard p-7 rounded-xl hairline-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-gold text-xs tracking-widest">★★★★★</span>
+              <span class="text-[10px] font-semibold uppercase tracking-widest text-silver px-2.5 py-1 rounded bg-obsidian">Sector 12 Landmark</span>
+            </div>
+            <p class="text-sm text-ivory/90 leading-relaxed">
+              “A trusted Sector 12 institution since the late nineties. We have ordered every family birthday and anniversary cake here—consistently fresh sponge, balanced sweetness, and genuinely honest pricing.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-ivory">Rajeshwar Malhotra</p>
+              <p class="text-[11px] text-silver">Block O, Sector 12, Noida</p>
+            </div>
+            <span class="text-[11px] text-goldMuted font-medium">Verified Local</span>
+          </div>
+        </div>
+    <!-- Review Card 2 -->
+        <div class="bg-slateCard p-7 rounded-xl hairline-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-gold text-xs tracking-widest">★★★★★</span>
+              <span class="text-[10px] font-semibold uppercase tracking-widest text-silver px-2.5 py-1 rounded bg-obsidian">Evening Counter</span>
+            </div>
+            <p class="text-sm text-ivory/90 leading-relaxed">
+              “Their hot paneer patties and golden cake rusks are unmatched in Noida. Evening hours get lively with regulars, yet the counter team moves efficiently and keeps every batch crisp.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-ivory">Meenakshi Joshi</p>
+              <p class="text-[11px] text-silver">Sector 22, Noida</p>
+            </div>
+            <span class="text-[11px] text-goldMuted font-medium">Verified Local</span>
+          </div>
+        </div>
+
+        <!-- Review Card 3 -->
+        <div class="bg-slateCard p-7 rounded-xl hairline-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-gold text-xs tracking-widest">★★★★★</span>
+              <span class="text-[10px] font-semibold uppercase tracking-widest text-silver px-2.5 py-1 rounded bg-obsidian">Bulk Catering</span>
+            </div>
+            <p class="text-sm text-ivory/90 leading-relaxed">
+              “Arranged 75 snack boxes and a custom two-tier engagement cake for a gathering near Barat Ghar. Wide variety within budget and seamless coordination over WhatsApp.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/[0.06] flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-ivory">Vikramaditya Singh</p>
+              <p class="text-[11px] text-silver">Sector 11, Noida</p>
+            </div>
+            <span class="text-[11px] text-goldMuted font-medium">Verified Local</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location & Store Hours Footer -->
+  <footer id="visit" class="bg-[#09090B] border-t border-white/[0.08] pt-16 pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 pb-14 border-b border-white/[0.08]">
+        
+        <!-- Store Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="font-serif font-bold text-2xl sm:text-3xl tracking-[0.12em] text-ivory uppercase block">
+              Rawat Bakery
+            </span>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-gold mt-1 block">
+              Est. 1999 • Sector 12, Noida
+            </span>
+          </div>
+
+          <p class="text-sm text-silver leading-relaxed">
+            Quick takeaway bakery counter & bespoke celebration cake studio. Listed on Zomato & Justdial.
+          </p>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3.5">
+              <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+              <div>
+                <p class="font-semibold text-ivory">Shop No-9, near Barat Ghar, Block O</p>
+                <p class="text-silver">Sector 12, Noida, Uttar Pradesh 201301</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5">
+              <i class="fa-solid fa-clock text-gold"></i>
+              <div>
+                <p class="font-semibold text-ivory">Open Daily • Closes 10:00 PM</p>
+                <p class="text-xs text-silver">Peak evening rush: 5:30 PM – 8:30 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3.5">
+              <i class="fa-solid fa-phone text-gold"></i>
+              <a href="tel:+919810608067" class="font-semibold text-ivory hover:text-gold transition">
+                +91 98106 08067 (098106 08067)
+              </a>
+            </div>
+          </div>
+<!-- Action Buttons -->
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://maps.google.com/?q=Rawat+Bakery+Shop+No-9+near+Barat+Ghar+Block+O+Sector+12+Noida+201301" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-slateCard hover:bg-slateElevated hairline-border text-ivory font-semibold text-xs uppercase tracking-wider transition inline-flex items-center gap-2">
+              <i class="fa-solid fa-diamond-turn-right text-gold"></i>
+              <span>Google Maps Directions</span>
+            </a>
+            <a href="https://wa.me/919810608067" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-gold hover:bg-goldMuted text-obsidian font-bold text-xs uppercase tracking-wider transition inline-flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-sm"></i>
+              <span>WhatsApp Counter</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dark-Styled Google Map Embed -->
+        <div class="lg:col-span-7">
+          <div class="rounded-xl overflow-hidden hairline-border bg-slateCard h-72 sm:h-80">
+            <iframe 
+              title="Rawat Bakery Sector 12 Noida Location"
+              src="https://maps.google.com/maps?q=Rawat%20Bakery%20Sector%2012%20Noida&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              class="w-full h-full border-0 grayscale invert contrast-90 opacity-85"
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <p class="text-xs text-silver mt-3 flex flex-wrap justify-between gap-2">
+            <span>Landmark: Near Barat Ghar, Block O, Sector 12, Noida 201301</span>
+            <span class="text-goldMuted">Rated 4.4 ★ (3,200+ Reviews) • ₹1–400</span>
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silver">
+        <p>© 2026 Rawat Bakery, Sector 12, Noida. All rights reserved.</p>
+        <p class="uppercase tracking-widest text-[11px] text-silver/70">Est. 1999 • Artisanal Cakes & Savory Bakes</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimalist Mobile Sticky Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-30 md:hidden bg-obsidian/95 backdrop-blur-md border-t border-white/[0.1] px-4 py-3 flex items-center gap-3">
+    <a href="tel:+919810608067" class="flex-1 py-2.5 rounded-lg bg-slateCard hairline-border text-ivory font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+      <i class="fa-solid fa-phone text-gold"></i>
+      <span>Call Now</span>
+    </a>
+    <a href="https://wa.me/919810608067?text=Hello%20Rawat%20Bakery!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-lg bg-gold text-obsidian font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+      <i class="fa-brands fa-whatsapp text-sm"></i>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+</body>
+</html>
+```
+
+
+
+
